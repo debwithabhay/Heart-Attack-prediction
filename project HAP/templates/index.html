@@ -39,7 +39,7 @@
 
                 <div class="field">
                     <label>AGE</label>
-                    <input type="number" name="age" placeholder="e.g. 52" required>
+                    <input type="number" name="age" placeholder="e.g. 52" min="1" max="120" required>
                 </div>
 
                 <div class="field">
@@ -128,6 +128,8 @@ function showLoader(){
     document.getElementById("loader").classList.remove("hidden");
 }
 </script>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
 
 </body>
 </html>
