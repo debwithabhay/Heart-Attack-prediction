@@ -4,26 +4,35 @@
     box-sizing:border-box;
 }
 
-body{
-    font-family:'Inter',sans-serif;
-    background:#2b0000;
-    display:flex;
-    justify-content:center;
-    align-items:center;
-    min-height:100vh;
+body {
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* Overlay + Image Path */
+    background: linear-gradient(rgba(20, 0, 0, 0.8), rgba(0, 0, 0, 0.95)), 
+                url('human-heart-design.jpg'); 
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
 }
 
 /* CARD */
-.card{
-    width:720px;
-    padding:50px;
-    border-radius:25px;
-    background:#3a0000;
-    box-shadow:0 0 60px rgba(255,0,0,0.2);
-    text-align:center;
-    color:#fff;
+.card {
+    width: 720px;
+    padding: 50px;
+    border-radius: 25px;
+    background: rgba(45, 0, 0, 0.65); 
+    backdrop-filter: blur(15px); /* Background image ko blur karega */
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+    text-align: center;
+    color: #fff;
 }
-
 /* HEART */
 .heart-glow{
     font-size:40px;
